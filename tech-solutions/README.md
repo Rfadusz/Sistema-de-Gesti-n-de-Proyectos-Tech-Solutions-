@@ -18,5 +18,5 @@ Para levantar este entorno de desarrollo no necesitas tener PHP ni Composer inst
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone [https://github.com/Rfadusz/Sistema-de-Gesti-n-de-Proyectos-Tech-Solutions-.git](https://github.com/Rfadusz/Sistema-de-Gesti-n-de-Proyectos-Tech-Solutions-.git)
-   cd Sistema-de-Gesti-n-de-Proyectos-Tech-Solutions-/tech-solutions
+git clone https://github.com/Rfadusz/Sistema-de-Gesti-n-de-Proyectos-Tech-Solutions-.git
+cd Sistema-de-Gesti-n-de-Proyectos-Tech-Solutions-/tech-solutions
