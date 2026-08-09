@@ -17,6 +17,6 @@ API RESTful desarrollada con el framework Laravel para la gestión integral de p
 Para levantar este entorno de desarrollo no necesitas tener PHP ni Composer instalados de forma nativa en tu equipo; todo corre bajo contenedores Docker.
 
 1. **Clonar el repositorio:**
-   ```bash
-git clone https://github.com/Rfadusz/Sistema-de-Gesti-n-de-Proyectos-Tech-Solutions-.git
-cd Sistema-de-Gesti-n-de-Proyectos-Tech-Solutions-/tech-solutions
+ ```bash
+   git clone https://github.com/Rfadusz/Sistema-de-Gesti-n-de-Proyectos-Tech-Solutions-.git
+   cd Sistema-de-Gesti-n-de-Proyectos-Tech-Solutions-/tech-solutions
